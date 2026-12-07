@@ -33,7 +33,8 @@
       <div class="top-actions">
         <button class="lang-btn" id="langBtn">EN</button>
         <button class="points-pill" data-page="rewards"><span>✦</span><b id="pointsTop">250</b><small data-i18n="points">نقطة</small><span class="plus">+</span></button>
-        <button class="avatar" data-page="profile">N</button>
+        <button class="outline-btn" id="googleLoginTopBtn" type="button">دخول Google</button>
+        <button class="avatar" id="userAvatarTop" data-page="profile">N</button>
       </div>
     </header>
     <section class="content">
@@ -57,11 +58,95 @@
       <section class="page" id="page-gallery"><div class="page-head"><div><div class="eyebrow">MY WORKSPACE</div><h1 data-i18n="myCreations">أعمالي</h1><p data-i18n="gallerySub">كل إبداعاتك في مكان واحد.</p></div></div><div class="empty-state"><div class="empty-icon">▦</div><h3 data-i18n="nothingYet">لا توجد أعمال بعد</h3><p data-i18n="nothingSub">ابدأ بإنشاء أول صورة أو فيديو وسيظهر هنا بعد ربط خدمات التوليد.</p><button class="primary-btn" data-page="image" data-i18n="startNow">ابدأ الآن</button></div></section>
       <section class="page" id="page-rewards"><div class="page-head"><div><div class="eyebrow">NOVA REWARDS</div><h1 data-i18n="rewardsTitle">النقاط والمكافآت</h1><p data-i18n="rewardsSub">تابع رصيدك وتعرّف على طرق كسب النقاط.</p></div></div><div class="balance-card"><span data-i18n="availableBalance">رصيدك الحالي</span><strong><span id="rewardBalance">250</span> <small data-i18n="points">نقطة</small></strong><p data-i18n="welcomePoints">نقاط ترحيبية لحسابك</p></div><div class="reward-methods"><article class="panel reward-item"><div class="reward-symbol">✦</div><div><h3 data-i18n="welcomeReward">مكافأة الترحيب</h3><p data-i18n="welcomeRewardDesc">تمت إضافة 250 نقطة تجريبية إلى رصيدك.</p></div><badge class="earned" data-i18n="added">تمت الإضافة</badge></article><article class="panel reward-item"><div class="reward-symbol">▶</div><div><h3 data-i18n="watchAd">مشاهدة إعلان مكافأة</h3><p data-i18n="adDesc">اكسب نقاطاً إضافية عند مشاهدة إعلان مؤهل بالكامل.</p><button class="outline-btn" id="adBtn" data-i18n="adComing">الإعلانات قريباً</button></article></div><p class="fine-print" data-i18n="adNote">سيتم تفعيل الإعلانات المكافئة بعد ربط مزود إعلانات يدعم هذا النوع. لا تُمنح نقاط حقيقية في هذه المعاينة.</p></section>
       <section class="page" id="page-vip"><div class="vip-hero"><div class="vip-label">✦ NOVA VIP</div><h1 data-i18n="vipHeadline">إبداع بلا حدود</h1><p data-i18n="vipHeadlineSub">ارتقِ بتجربتك وافتح أدوات أكثر لصناعة محتوى استثنائي.</p><div class="vip-orb">♛</div></div><div class="plans"><article class="panel plan"><span class="plan-name">FREE</span><h2 data-i18n="freePlan">الخطة المجانية</h2><div class="price">$0 <small data-i18n="forever">/ دائماً</small></div><ul><li data-i18n="freeBenefit1">رصيد نقاط ترحيبي</li><li data-i18n="freeBenefit2">الوصول للأدوات الأساسية</li><li data-i18n="freeBenefit3">معرض أعمالك</li></ul><button class="outline-btn" disabled data-i18n="currentPlan">خطتك الحالية</button></article><article class="panel plan featured"><span class="plan-name gold-text">✦ NOVA VIP</span><h2 data-i18n="vipPlan">الخطة المميزة</h2><div class="price">— <small data-i18n="launching">سيُعلن السعر عند الإطلاق</small></div><ul><li data-i18n="vipBenefit1">نقاط شهرية إضافية</li><li data-i18n="vipBenefit2">جودة وأولوية أعلى</li><li data-i18n="vipBenefit3">أدوات ومزايا حصرية</li><li data-i18n="vipBenefit4">تجربة بإعلانات أقل</li></ul><button class="primary-btn wide" disabled data-i18n="comingSoon">قريباً</button></article></div></section>
-      <section class="page" id="page-profile"><div class="page-head"><div><div class="eyebrow">YOUR ACCOUNT</div><h1 data-i18n="profileTitle">الملف الشخصي</h1><p data-i18n="profileSub">إعدادات حسابك في NOVA AI.</p></div></div><div class="panel profile-panel"><div class="profile-avatar">N</div><div><h2 data-i18n="guestUser">مستخدم تجريبي</h2><p>guest@nova-ai.demo</p><span class="member-chip">FREE MEMBER</span></div></div><div class="panel profile-note"><b data-i18n="authNote">تسجيل الحساب غير مفعّل بعد</b><p data-i18n="authDesc">هذه معاينة للواجهة. سنضيف التسجيل بالبريد الإلكتروني وتأكيد الحساب واستعادة كلمة المرور عند ربط قاعدة البيانات في المرحلة التالية.</p></div></section>
+      <section class="page" id="page-profile"><div class="page-head"><div><div class="eyebrow">YOUR ACCOUNT</div><h1 data-i18n="profileTitle">الملف الشخصي</h1><p data-i18n="profileSub">إعدادات حسابك في NOVA AI.</p></div></div><div class="panel profile-panel"><div class="profile-avatar" id="profileAvatar">N</div><div><h2 id="profileName" data-i18n="guestUser">مستخدم تجريبي</h2><p id="profileEmail">guest@nova-ai.demo</p><span class="member-chip" id="memberStatus">FREE MEMBER</span></div></div><div class="panel profile-note" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;"><div><b id="authStatusTitle">تسجيل الدخول عبر Google</b><p id="authStatusDesc" style="margin:4px 0 0;">اربط حسابك في Google لتسجيل الدخول وحفظ جلستك عبر Supabase.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap;"><button class="primary-btn" id="googleLoginBtn" type="button">تسجيل الدخول بحساب Google</button><button class="outline-btn" id="googleLogoutBtn" type="button" style="display:none;">تسجيل الخروج</button></div></div></section>
       <footer><span>© 2026 NOVA AI</span><span data-i18n="footer">اصنع شيئاً مدهشاً.</span><span>CREATED FOR CREATORS ✦</span></footer>
     </section>
   </main>
 </div>
 <div class="toast" id="toast"></div>
 <script type="module" src="app.js"></script>
+<script type="module">
+  import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+
+  const SUPABASE_URL = 'https://fjmihdxktjgldboxkupa.supabase.co';
+  const SUPABASE_ANON_KEY = 'YOUR_PUBLISHABLE_OR_ANON_KEY';
+  const REDIRECT_URL = 'https://majdmajd28280-coder.github.io/nova_Ai/';
+
+  const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+  const googleLoginBtn = document.getElementById('googleLoginBtn');
+  const googleLoginTopBtn = document.getElementById('googleLoginTopBtn');
+  const googleLogoutBtn = document.getElementById('googleLogoutBtn');
+  const profileName = document.getElementById('profileName');
+  const profileEmail = document.getElementById('profileEmail');
+  const profileAvatar = document.getElementById('profileAvatar');
+  const userAvatarTop = document.getElementById('userAvatarTop');
+  const authStatusTitle = document.getElementById('authStatusTitle');
+  const authStatusDesc = document.getElementById('authStatusDesc');
+
+  async function signInWithGoogle() {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: 'google',
+      options: {
+        redirectTo: REDIRECT_URL
+      }
+    });
+
+    if (error) {
+      alert('تعذر بدء تسجيل الدخول عبر Google: ' + error.message);
+    }
+  }
+
+  async function signOut() {
+    const { error } = await supabase.auth.signOut();
+    if (error) {
+      alert('تعذر تسجيل الخروج: ' + error.message);
+    }
+  }
+
+  googleLoginBtn?.addEventListener('click', signInWithGoogle);
+  googleLoginTopBtn?.addEventListener('click', signInWithGoogle);
+  googleLogoutBtn?.addEventListener('click', signOut);
+
+  function renderUserSession(session) {
+    const user = session?.user;
+
+    if (user) {
+      const displayName = user.user_metadata?.full_name || user.user_metadata?.name || user.email?.split('@')[0] || 'مستخدم NOVA AI';
+      const email = user.email || '';
+      const initial = displayName.trim().charAt(0).toUpperCase() || 'N';
+
+      if (profileName) profileName.textContent = displayName;
+      if (profileEmail) profileEmail.textContent = email;
+      if (profileAvatar) profileAvatar.textContent = initial;
+      if (userAvatarTop) userAvatarTop.textContent = initial;
+
+      if (authStatusTitle) authStatusTitle.textContent = 'تم تسجيل الدخول عبر Google';
+      if (authStatusDesc) authStatusDesc.textContent = `الحساب النشط: ${email}`;
+
+      if (googleLoginBtn) googleLoginBtn.style.display = 'none';
+      if (googleLoginTopBtn) googleLoginTopBtn.style.display = 'none';
+      if (googleLogoutBtn) googleLogoutBtn.style.display = 'inline-flex';
+    } else {
+      if (profileName) profileName.textContent = 'مستخدم تجريبي';
+      if (profileEmail) profileEmail.textContent = 'guest@nova-ai.demo';
+      if (profileAvatar) profileAvatar.textContent = 'N';
+      if (userAvatarTop) userAvatarTop.textContent = 'N';
+
+      if (authStatusTitle) authStatusTitle.textContent = 'تسجيل الدخول عبر Google';
+      if (authStatusDesc) authStatusDesc.textContent = 'اربط حسابك في Google لتسجيل الدخول وحفظ جلستك عبر Supabase.';
+
+      if (googleLoginBtn) googleLoginBtn.style.display = 'inline-flex';
+      if (googleLoginTopBtn) googleLoginTopBtn.style.display = 'inline-flex';
+      if (googleLogoutBtn) googleLogoutBtn.style.display = 'none';
+    }
+  }
+
+  const { data: { session } } = await supabase.auth.getSession();
+  renderUserSession(session);
+
+  supabase.auth.onAuthStateChange((_event, nextSession) => {
+    renderUserSession(nextSession);
+  });
+</script>
 </body></html>
