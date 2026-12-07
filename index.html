@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18"><title>NOVA AI — Creator Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" aria-label="NOVA AI"><span class="brand-mark">✦</span><span>NOVA <b>AI</b><small>CREATOR STUDIO</small></span></a>
+    <div class="side-label" data-i18n="workspace">مساحة العمل</div>
+    <nav class="nav">
+      <button class="nav-item active" data-page="home"><span>⌂</span><i data-i18n="home">الرئيسية</i></button>
+      <button class="nav-item" data-page="image"><span>▧</span><i data-i18n="image">توليد الصور</i><em>AI</em></button>
+      <button class="nav-item" data-page="video"><span>▶</span><i data-i18n="video">توليد الفيديو</i><em>AI</em></button>
+      <button class="nav-item" data-page="gallery"><span>▦</span><i data-i18n="gallery">أعمالي</i></button>
+    </nav>
+    <div class="side-label" data-i18n="account">الحساب</div>
+    <nav class="nav">
+      <button class="nav-item" data-page="rewards"><span>◇</span><i data-i18n="rewards">المكافآت والنقاط</i></button>
+      <button class="nav-item" data-page="vip"><span>♛</span><i data-i18n="vip">عضوية VIP</i></button>
+      <button class="nav-item" data-page="profile"><span>◉</span><i data-i18n="profile">الملف الشخصي</i></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-icon">?</div><div><b data-i18n="needHelp">تحتاج مساعدة؟</b><small data-i18n="support">مركز الدعم قريباً</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn">☰</button>
+      <div class="breadcrumb"><span>NOVA AI</span><span class="muted">/</span><b id="pageTitle">الرئيسية</b></div>
+      <div class="top-actions">
+        <button class="lang-btn" id="langBtn">EN</button>
+        <button class="points-pill" data-page="rewards"><span>✦</span><b id="pointsTop">250</b><small data-i18n="points">نقطة</small><span class="plus">+</span></button>
+        <button class="avatar" data-page="profile">N</button>
+      </div>
+    </header>
+    <section class="content">
+      <section class="page active" id="page-home">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="pulse"></span><span data-i18n="creativeWorkspace">مساحة إبداعك الذكية</span></div><h1><span data-i18n="welcome">مرحباً بك في</span> <span class="gradient">NOVA AI</span></h1><p data-i18n="welcomeSub">حوّل أفكارك إلى صور وفيديوهات احترافية في مكان واحد.</p></div><div class="welcome-orb">✦<span></span></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon purple">✦</div><small data-i18n="yourBalance">رصيد نقاطك</small><strong id="balanceStat">250</strong><span data-i18n="welcomePoints">نقاط ترحيبية لحسابك</span></article>
+          <article class="stat-card"><div class="stat-icon blue">▧</div><small data-i18n="imagesCreated">الصور المُنشأة</small><strong>0</strong><span data-i18n="startCreating">ابدأ أول إبداع لك</span></article>
+          <article class="stat-card"><div class="stat-icon pink">▶</div><small data-i18n="videosCreated">الفيديوهات المُنشأة</small><strong>0</strong><span data-i18n="bringIdeas">حوّل أفكارك إلى حركة</span></article>
+          <article class="stat-card"><div class="stat-icon gold">♛</div><small data-i18n="membership">العضوية</small><strong class="member">FREE</strong><span data-i18n="upgradeAnytime">طوّر عضويتك في أي وقت</span></article>
+        </div>
+        <div class="section-heading"><div><h2 data-i18n="startCreatingTitle">ابدأ بصناعة محتواك</h2><p data-i18n="chooseTool">اختر الأداة المناسبة لفكرتك</p></div><span class="live-tag"><i></i> AI STUDIO</span></div>
+        <div class="create-grid">
+          <article class="create-card image-card"><div class="card-art art-image"><div class="art-sun"></div><div class="art-mountain"></div><div class="art-star">✦</div></div><div class="create-copy"><span class="tool-kicker">NOVA IMAGE</span><h3 data-i18n="imageTitle">حوّل كلماتك إلى صور</h3><p data-i18n="imageDesc">ابتكر صوراً واقعية وفنية وإعلانات جذابة بمجرد وصف فكرتك.</p><button class="primary-btn" data-page="image"><span data-i18n="createImage">أنشئ صورة</span><b>↗</b></button></div></article>
+          <article class="create-card video-card"><div class="card-art art-video"><div class="video-frame"><span>▶</span></div><div class="video-glow"></div></div><div class="create-copy"><span class="tool-kicker">NOVA MOTION</span><h3 data-i18n="videoTitle">امنح أفكارك الحياة</h3><p data-i18n="videoDesc">حوّل النص أو الصورة إلى فيديو قصير يناسب منصات التواصل.</p><button class="primary-btn" data-page="video"><span data-i18n="createVideo">أنشئ فيديو</span><b>↗</b></button></div></article>
+        </div>
+        <div class="bottom-grid"><article class="panel rewards-panel"><div class="panel-icon">◇</div><div><h3 data-i18n="earnMore">اجمع نقاطاً أكثر</h3><p data-i18n="earnDesc">تابع المكافآت المتاحة واستخدم نقاطك لإنشاء محتوى جديد.</p><button class="text-btn" data-page="rewards"><span data-i18n="exploreRewards">استكشف المكافآت</span> ←</button></div></article><article class="panel vip-panel"><div class="vip-crown">♛</div><div><span class="vip-label">NOVA VIP</span><h3 data-i18n="unlockPotential">أطلق كامل إمكانياتك</h3><p data-i18n="vipDesc">اكتشف مزايا العضوية المتقدمة عند الإطلاق.</p><button class="text-btn" data-page="vip"><span data-i18n="discoverVip">اكتشف VIP</span> ←</button></div></article></div>
+      </section>
+      <section class="page" id="page-image"><div class="page-head"><div><div class="eyebrow">NOVA IMAGE</div><h1 data-i18n="imageStudio">استوديو الصور</h1><p data-i18n="imageStudioSub">صف فكرتك ودع NOVA تساعدك على تحويلها إلى صورة.</p></div><span class="cost-chip">✦ 20 <span data-i18n="pointsEach">نقطة / صورة تجريبية</span></span></div><div class="studio-layout"><div class="panel form-panel"><label data-i18n="describeImage">صف الصورة التي تريد إنشاءها</label><textarea id="imagePrompt" data-placeholder="مثال: صورة إعلانية عصرية لزجاجة عطر على خلفية أنيقة..." placeholder="مثال: صورة إعلانية عصرية لزجاجة عطر على خلفية أنيقة..."></textarea><div class="form-row"><div><label data-i18n="style">النمط</label><select id="imageStyle"><option value="realistic" data-i18n="realistic">واقعي</option><option value="cinematic" data-i18n="cinematic">سينمائي</option><option value="3d" data-i18n="threeD">ثلاثي الأبعاد</option><option value="art" data-i18n="artistic">فني</option></select></div><div><label data-i18n="ratio">الأبعاد</label><select id="imageRatio"><option>1:1</option><option>16:9</option><option>9:16</option><option>4:5</option></select></div></div><button class="primary-btn wide" id="imageGenerate" data-i18n="generateImage">إنشاء صورة تجريبية <span>✦</span></button><small class="fine-print" data-i18n="demoNotice">واجهة تجريبية — ربط محرك توليد الصور سيتم في المرحلة الثانية.</small></div><div class="panel preview-panel"><div class="preview-placeholder" id="imagePreview"><div class="preview-symbol">✧</div><b data-i18n="yourCreationHere">ستظهر صورتك هنا</b><span data-i18n="previewSub">اكتب وصفاً واضحاً للبدء</span></div></div></div></section>
+      <section class="page" id="page-video"><div class="page-head"><div><div class="eyebrow">NOVA MOTION</div><h1 data-i18n="videoStudio">استوديو الفيديو</h1><p data-i18n="videoStudioSub">حوّل وصفك أو صورتك إلى فكرة فيديو إبداعية.</p></div><span class="cost-chip">✦ <span data-i18n="from">يبدأ من</span> 100 <span data-i18n="points">نقطة</span></span></div><div class="studio-layout"><div class="panel form-panel"><label data-i18n="describeVideo">صف الفيديو الذي تتخيله</label><textarea id="videoPrompt" placeholder="مثال: لقطة سينمائية لمدينة مستقبلية وقت الغروب..."></textarea><div class="form-row"><div><label data-i18n="duration">المدة</label><select id="videoDuration"><option value="5">5 sec</option><option>10 sec</option></select></div><div><label data-i18n="format">التنسيق</label><select id="videoFormat"><option value="9:16">9:16 Reels</option><option>16:9 YouTube</option><option>1:1 Square</option></select></div></div><button class="primary-btn wide" id="videoGenerate" data-i18n="generateVideo">إنشاء فيديو تجريبي <span>▶</span></button><small class="fine-print" data-i18n="videoDemoNotice">واجهة تجريبية — ربط محرك الفيديو سيتم في المرحلة الثانية.</small></div><div class="panel preview-panel"><div class="preview-placeholder"><div class="preview-symbol">▶</div><b data-i18n="videoHere">معاينة الفيديو ستظهر هنا</b><span data-i18n="previewSub">اكتب وصفاً واضحاً للبدء</span></div></div></div></section>
+      <section class="page" id="page-gallery"><div class="page-head"><div><div class="eyebrow">MY WORKSPACE</div><h1 data-i18n="myCreations">أعمالي</h1><p data-i18n="gallerySub">كل إبداعاتك في مكان واحد.</p></div></div><div class="empty-state"><div class="empty-icon">▦</div><h3 data-i18n="nothingYet">لا توجد أعمال بعد</h3><p data-i18n="nothingSub">ابدأ بإنشاء أول صورة أو فيديو وسيظهر هنا بعد ربط خدمات التوليد.</p><button class="primary-btn" data-page="image" data-i18n="startNow">ابدأ الآن</button></div></section>
+      <section class="page" id="page-rewards"><div class="page-head"><div><div class="eyebrow">NOVA REWARDS</div><h1 data-i18n="rewardsTitle">النقاط والمكافآت</h1><p data-i18n="rewardsSub">تابع رصيدك وتعرّف على طرق كسب النقاط.</p></div></div><div class="balance-card"><span data-i18n="availableBalance">رصيدك الحالي</span><strong><span id="rewardBalance">250</span> <small data-i18n="points">نقطة</small></strong><p data-i18n="welcomePoints">نقاط ترحيبية لحسابك</p></div><div class="reward-methods"><article class="panel reward-item"><div class="reward-symbol">✦</div><div><h3 data-i18n="welcomeReward">مكافأة الترحيب</h3><p data-i18n="welcomeRewardDesc">تمت إضافة 250 نقطة تجريبية إلى رصيدك.</p></div><badge class="earned" data-i18n="added">تمت الإضافة</badge></article><article class="panel reward-item"><div class="reward-symbol">▶</div><div><h3 data-i18n="watchAd">مشاهدة إعلان مكافأة</h3><p data-i18n="adDesc">اكسب نقاطاً إضافية عند مشاهدة إعلان مؤهل بالكامل.</p><button class="outline-btn" id="adBtn" data-i18n="adComing">الإعلانات قريباً</button></article></div><p class="fine-print" data-i18n="adNote">سيتم تفعيل الإعلانات المكافئة بعد ربط مزود إعلانات يدعم هذا النوع. لا تُمنح نقاط حقيقية في هذه المعاينة.</p></section>
+      <section class="page" id="page-vip"><div class="vip-hero"><div class="vip-label">✦ NOVA VIP</div><h1 data-i18n="vipHeadline">إبداع بلا حدود</h1><p data-i18n="vipHeadlineSub">ارتقِ بتجربتك وافتح أدوات أكثر لصناعة محتوى استثنائي.</p><div class="vip-orb">♛</div></div><div class="plans"><article class="panel plan"><span class="plan-name">FREE</span><h2 data-i18n="freePlan">الخطة المجانية</h2><div class="price">$0 <small data-i18n="forever">/ دائماً</small></div><ul><li data-i18n="freeBenefit1">رصيد نقاط ترحيبي</li><li data-i18n="freeBenefit2">الوصول للأدوات الأساسية</li><li data-i18n="freeBenefit3">معرض أعمالك</li></ul><button class="outline-btn" disabled data-i18n="currentPlan">خطتك الحالية</button></article><article class="panel plan featured"><span class="plan-name gold-text">✦ NOVA VIP</span><h2 data-i18n="vipPlan">الخطة المميزة</h2><div class="price">— <small data-i18n="launching">سيُعلن السعر عند الإطلاق</small></div><ul><li data-i18n="vipBenefit1">نقاط شهرية إضافية</li><li data-i18n="vipBenefit2">جودة وأولوية أعلى</li><li data-i18n="vipBenefit3">أدوات ومزايا حصرية</li><li data-i18n="vipBenefit4">تجربة بإعلانات أقل</li></ul><button class="primary-btn wide" disabled data-i18n="comingSoon">قريباً</button></article></div></section>
+      <section class="page" id="page-profile"><div class="page-head"><div><div class="eyebrow">YOUR ACCOUNT</div><h1 data-i18n="profileTitle">الملف الشخصي</h1><p data-i18n="profileSub">إعدادات حسابك في NOVA AI.</p></div></div><div class="panel profile-panel"><div class="profile-avatar">N</div><div><h2 data-i18n="guestUser">مستخدم تجريبي</h2><p>guest@nova-ai.demo</p><span class="member-chip">FREE MEMBER</span></div></div><div class="panel profile-note"><b data-i18n="authNote">تسجيل الحساب غير مفعّل بعد</b><p data-i18n="authDesc">هذه معاينة للواجهة. سنضيف التسجيل بالبريد الإلكتروني وتأكيد الحساب واستعادة كلمة المرور عند ربط قاعدة البيانات في المرحلة التالية.</p></div></section>
+      <footer><span>© 2026 NOVA AI</span><span data-i18n="footer">اصنع شيئاً مدهشاً.</span><span>CREATED FOR CREATORS ✦</span></footer>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body></html>
